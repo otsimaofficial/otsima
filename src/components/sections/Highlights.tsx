@@ -3,7 +3,6 @@ import type { CSSProperties, ReactNode } from "react";
 import {
   appData,
   certificationLinks,
-  eventPics,
   experienceData,
   projectData,
   websiteProjects,
@@ -198,20 +197,6 @@ const Highlights = () => {
             />
           ))}
         </div>
-      </Shell>
-
-      <Shell
-        id="events-preview"
-        title="Events"
-        blurb="Moments from events and communities I have been part of."
-        to="/events"
-      >
-        <ImageStrip
-          images={eventPics.map((e) => e.pic)}
-          to="/events"
-          seconds={40}
-          className="h-40 md:h-56"
-        />
       </Shell>
 
       <Shell

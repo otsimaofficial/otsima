@@ -4,7 +4,6 @@ export const navLinks = [
   { label: "Certification", link: "/certificates" },
   { label: "Projects", link: "/projects" },
   { label: "Apps", link: "/apps" },
-  { label: "Events", link: "/events" },
   { label: "Blog", link: "/blog" },
 ];
 
