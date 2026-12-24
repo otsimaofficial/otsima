@@ -3,7 +3,6 @@ export const navLinks = [
   { label: "Experience", link: "/experience" },
   { label: "Certification", link: "/certificates" },
   { label: "Projects", link: "/projects" },
-  { label: "Apps", link: "/apps" },
   { label: "Blog", link: "/blog" },
 ];
 
@@ -161,28 +160,7 @@ export const eventPics = [
   { pic: "/events/event4.png" },
 ];
 
-export const websiteProjects = [
-  {
-    name: "El Kavod Media",
-    url: "https://elkavodmedia.com/",
-    image: "/websites/elkavod.jpg",
-    kind: "Client website",
-  },
-  {
-    name: "The Media Bro",
-    url: "https://themediabro.com/",
-    image: "/websites/themediabro.jpg",
-    kind: "Client website",
-  },
-  {
-    name: "Light Waters Marine",
-    url: "https://lightwatersmarine.com/",
-    image: "/websites/lightwaters.jpg",
-    kind: "Client website",
-  },
-];
-
-export const appData = [
+export const softwareProjects = [
   {
     name: "Naira Lens",
     // Served from this domain (proxied to Vercel) via rewrites in vercel.json

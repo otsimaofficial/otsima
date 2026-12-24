@@ -3,7 +3,6 @@ import Home from './pages/Home'
 import Experience from "./pages/Experience.tsx";
 import Certificates from "./pages/Certificates.tsx";
 import Projects from "./pages/Projects.tsx";
-import Apps from "./pages/Apps.tsx";
 import Blog from "./pages/Blog.tsx";
 import PageLayout from "./components/layout/PageLayout.tsx";
 import gsap from 'gsap'
@@ -20,7 +19,7 @@ const App = () => {
                     <Route  path="/experience" element={<Experience/>} />
                     <Route  path="/certificates" element={<Certificates/>} />
                     <Route  path="/projects" element={<Projects/>} />
-                    <Route  path="/apps" element={<Apps/>} />
+                    <Route  path="/apps" element={<Navigate to="/" replace />} />
                     <Route  path="/events" element={<Navigate to="/" replace />} />
                     <Route  path="/blog" element={<Blog/>} />
                 </Route>

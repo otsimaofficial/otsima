@@ -1,11 +1,10 @@
 import { Link } from "react-router-dom";
 import type { CSSProperties, ReactNode } from "react";
 import {
-  appData,
+  softwareProjects,
   certificationLinks,
   experienceData,
   projectData,
-  websiteProjects,
 } from "../../constants";
 import { useMediumArticles } from "../../hooks/useMediumArticles";
 
@@ -157,36 +156,11 @@ const Highlights = () => {
       <Shell
         id="projects-preview"
         title="Projects"
-        blurb="Websites I have designed and developed for clients, plus my engineering project work."
+        blurb="Financial research tools and biomedical engineering projects."
         to="/projects"
       >
-        <div className="grid gap-4 md:grid-cols-3">
-          {websiteProjects.map((w) => (
-            <SiteCard
-              key={w.url}
-              href={w.url}
-              image={w.image}
-              title={w.name}
-              sub={`${w.kind} · ${new URL(w.url).hostname}`}
-            />
-          ))}
-        </div>
-        <ImageStrip
-          images={projectData.flatMap((p) => p.images)}
-          to="/projects"
-          seconds={60}
-          className="h-28 md:h-36"
-        />
-      </Shell>
-
-      <Shell
-        id="apps-preview"
-        title="Apps"
-        blurb="Applications I have built myself."
-        to="/apps"
-      >
-        <div className="grid gap-4 md:grid-cols-3">
-          {appData.map((a) => (
+        <div className="max-w-lg">
+          {softwareProjects.map((a) => (
             <SiteCard
               key={a.name}
               href={a.url}
@@ -197,6 +171,12 @@ const Highlights = () => {
             />
           ))}
         </div>
+        <ImageStrip
+          images={projectData.flatMap((p) => p.images)}
+          to="/projects"
+          seconds={60}
+          className="h-28 md:h-36"
+        />
       </Shell>
 
       <Shell

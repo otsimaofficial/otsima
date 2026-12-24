@@ -1,4 +1,4 @@
-import { projectData, websiteProjects } from "../constants";
+import { projectData, softwareProjects } from "../constants";
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 import { useRef, useState } from "react";
@@ -31,42 +31,34 @@ const Projects = () => {
       <div className="projects-header space-y-6">
         <h2 className="text-primary text-5xl font-bold">Projects</h2>
         <p className="text-[#111827] text-sm md:text-2xl">
-          Work that reflects my passion for improving healthcare through
-          engineering, data, and decentralized systems.
+          My work in financial research and biomedical engineering.
         </p>
       </div>
-      <div className="project-item md:mt-16 space-y-6">
-        <h3 className="text-primary text-3xl font-bold">Website projects</h3>
-        <p className="text-[#111827] md:text-lg">
-          Websites I designed and developed (front end and back end) for
-          clients.
-        </p>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          {websiteProjects.map((w) => (
-            <a
-              key={w.url}
-              href={w.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group block bg-tetiary rounded-lg overflow-hidden hover:shadow-lg transition-shadow"
-            >
-              <img
-                src={w.image}
-                alt={w.name}
-                className="w-full aspect-[16/10] object-cover object-top"
-              />
-              <div className="p-5">
-                <p className="font-bold text-primary text-xl group-hover:underline">
-                  {w.name}
-                </p>
-                <p className="text-secondary text-sm">
-                  {w.kind} · {new URL(w.url).hostname}
-                </p>
-              </div>
-            </a>
-          ))}
-        </div>
+      <div className="project-item mt-10">
+        {softwareProjects.map((a) => (
+          <a
+            key={a.name}
+            href={a.url}
+            className="group grid md:grid-cols-2 items-center bg-tetiary rounded-lg overflow-hidden hover:shadow-lg transition-shadow"
+          >
+            <img
+              src={a.image}
+              alt={a.name}
+              className="w-full aspect-[16/10] object-cover object-top"
+            />
+            <div className="p-5 md:p-10 space-y-2">
+              <p className="font-bold text-primary text-xl group-hover:underline">
+                {a.name}
+              </p>
+              <p className="text-secondary text-sm">{a.description}</p>
+              <p className="text-primary text-sm font-medium">
+                {a.displayUrl}
+              </p>
+            </div>
+          </a>
+        ))}
       </div>
+
       <div className="bg-tetiary p-6 md:p-12 lg:p-16 md:mt-16 md:mb-20">
         {projectData.map((project, i) => (
           <div key={i} className="project-item mb-12 last:mb-0">

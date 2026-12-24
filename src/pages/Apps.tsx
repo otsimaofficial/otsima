@@ -1,7 +1,6 @@
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 import { FaGithub } from "react-icons/fa";
-import { appData } from "../constants";
 
 const pillars = [
   {
@@ -68,31 +67,6 @@ const Apps = () => {
           <FaGithub className="size-5" />
           View on GitHub
         </a>
-      </div>
-
-      <div className="apps-pillar grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-10 mt-10">
-        {appData.map((a) => (
-          <a
-            key={a.name}
-            href={a.url}
-            className="group block bg-tetiary rounded-lg overflow-hidden hover:shadow-lg transition-shadow"
-          >
-            <img
-              src={a.image}
-              alt={a.name}
-              className="w-full aspect-[16/10] object-cover object-top"
-            />
-            <div className="p-5 space-y-2">
-              <p className="font-bold text-primary text-xl group-hover:underline">
-                {a.name}
-              </p>
-              <p className="text-secondary text-sm">{a.description}</p>
-              <p className="text-primary text-sm font-medium">
-                {a.displayUrl}
-              </p>
-            </div>
-          </a>
-        ))}
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-10 mt-6">
