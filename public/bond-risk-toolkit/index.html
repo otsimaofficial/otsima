@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Bond Pricing &amp; Risk Toolkit · Otsima Research</title>
+    <link rel="icon" href="mark.svg" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="bond.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap top">
+        <a class="brand" href="#overview"
+          ><img width="38" height="38" alt="" src="mark.svg" />Bond Risk
+          <b>Toolkit</b></a
+        >
+        <nav aria-label="Research views"></nav>
+        <a class="back" href="https://www.otsima.dev/projects">Portfolio ↗</a>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="intro">
+        <div>
+          <small>OTSIMA FINANCIAL RESEARCH &nbsp; / &nbsp; 03</small>
+          <h1>Bond Pricing &amp; Risk Toolkit</h1>
+          <p>
+            How closely do duration and convexity track a bond’s repriced cash
+            flows?
+          </p>
+        </div>
+        <span class="badge">Synthetic · NGN</span>
+      </div>
+      <form>
+        <label>Research instrument<select id="bond"></select></label>
+        <label>Settlement date<select id="date"></select></label>
+        <label>Yield experiment<select id="shock"></select></label>
+        <button disabled>Run experiment →</button>
+      </form>
+      <div id="status" role="status">Checking valuation snapshots…</div>
+      <article></article>
+      <footer>
+        Educational research · Fictional instruments, not market quotes or
+        investment advice.
+        <a href="https://github.com/otsimaofficial/bond-risk-toolkit"
+          >Python package &amp; methodology ↗</a
+        >
+      </footer>
+    </main>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

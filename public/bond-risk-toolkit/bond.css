@@ -1,0 +1,105 @@
+.intro p {
+  max-width: 62ch;
+}
+.meta {
+  font-size: 15px;
+  margin: 16px 0;
+}
+.stat strong {
+  font-size: clamp(24px, 2.6vw, 35px);
+}
+.key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 10px 0;
+  font-size: 14px;
+}
+.pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.pair section {
+  margin: 0;
+  min-width: 0;
+}
+tr[data-base] {
+  background: #e9f6ef;
+}
+td {
+  white-space: nowrap;
+}
+button:disabled {
+  opacity: 0.6;
+}
+svg text {
+  font-family: Outfit, Arial, sans-serif;
+}
+h2 {
+  font-size: 23px;
+}
+.scroll:focus-visible {
+  outline-offset: -3px;
+}
+section a {
+  display: inline-block;
+  margin-top: 8px;
+}
+@media (max-width: 1000px) {
+  .pair {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 700px) {
+  form label:first-child {
+    grid-column: 1/-1;
+  }
+  .brand {
+    font-size: 19px;
+  }
+  select {
+    font-size: 13px;
+  }
+  .tip:focus:after,
+  .tip:hover:after {
+    position: fixed;
+    bottom: 8px;
+    left: 5%;
+    width: 80%;
+  }
+  .stat p {
+    font-size: 13px;
+  }
+  .meta {
+    font-size: 14px;
+  }
+  .scroll td {
+    font-size: 14px;
+  }
+}
+@media print {
+  .pair {
+    display: block;
+  }
+  section,
+  figure {
+    padding: 8px;
+  }
+  td,
+  th {
+    font-size: 9pt;
+  }
+  section {
+    break-inside: auto;
+  }
+  tr {
+    break-inside: avoid;
+  }
+  .scroll {
+    overflow: visible;
+  }
+  .key {
+    font-size: 11px;
+  }
+}

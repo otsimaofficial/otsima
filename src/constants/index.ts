@@ -162,6 +162,14 @@ export const eventPics = [
 
 export const softwareProjects = [
   {
+    name: "Bond Pricing & Risk Toolkit",
+    url: "/bond-risk-toolkit/",
+    displayUrl: "otsima.dev/bond-risk-toolkit",
+    image: "/websites/bond-risk-toolkit.svg",
+    description:
+      "Explore fictional NGN bonds, reconcile cash flows and yields, and compare duration and convexity estimates with full repricing.",
+  },
+  {
     name: "Credit Scorecard & Model Validation Lab",
     url: "/credit-scorecard/",
     displayUrl: "otsima.dev/credit-scorecard",
