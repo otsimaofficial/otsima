@@ -1,0 +1,140 @@
+.intro p {
+  max-width: 68ch;
+}
+.intro h1 {
+  font-size: clamp(30px, 3.5vw, 44px);
+}
+.pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin: 18px 0;
+}
+.pair > * {
+  margin: 0;
+  min-width: 0;
+}
+.key {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+  font-size: 14px;
+}
+.key span:first-child {
+  color: #0f714d;
+}
+.key span:last-child {
+  color: #344a70;
+}
+.track {
+  height: 10px;
+  background: #eef3f0;
+  min-width: 72px;
+  border-radius: 4px;
+  overflow: hidden;
+}
+.track i {
+  display: block;
+  height: 100%;
+  background: #0f7d52;
+}
+td {
+  white-space: nowrap;
+}
+h2 {
+  font-size: 23px;
+}
+.meta {
+  margin-top: 20px;
+  font-size: 14px;
+}
+.note {
+  background: #f4f9f6;
+  border: 0;
+}
+article > p {
+  margin: 12px 0;
+}
+article svg {
+  font-family: Outfit, Arial, sans-serif;
+}
+figure svg {
+  max-height: 355px;
+}
+section,
+figure {
+  padding: 21px;
+}
+#status {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 1050px) {
+  .pair {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 700px) {
+  .top {
+    gap: 0;
+  }
+  .brand {
+    font-size: 20px;
+  }
+  form label:first-child {
+    grid-column: 1/-1;
+  }
+  form select {
+    font-size: 13px;
+  }
+  .stat strong {
+    font-size: 26px;
+  }
+  figure,
+  section {
+    padding: 14px;
+  }
+  td,
+  th {
+    font-size: 14px;
+  }
+  .stats .stat p {
+    font-size: 13px;
+  }
+  .tip {
+    position: static;
+  }
+  .tip:focus:after,
+  .tip:hover:after {
+    position: fixed;
+    left: 5%;
+    bottom: 8px;
+    width: 80%;
+    z-index: 5;
+  }
+}
+@media print {
+  .pair {
+    display: block;
+  }
+  .pair > * {
+    margin: 12px 0;
+  }
+  .scroll {
+    overflow: visible;
+  }
+  td,
+  th {
+    font-size: 9pt;
+  }
+  article > p {
+    overflow-wrap: anywhere;
+  }
+  section,
+  figure {
+    break-inside: avoid;
+  }
+  svg {
+    max-height: 220px;
+  }
+}

@@ -162,6 +162,14 @@ export const eventPics = [
 
 export const softwareProjects = [
   {
+    name: "Credit Scorecard & Model Validation Lab",
+    url: "/credit-scorecard/",
+    displayUrl: "otsima.dev/credit-scorecard",
+    image: "/websites/credit-scorecard.svg",
+    description:
+      "Compare a transparent credit scorecard with XGBoost on synthetic histories. Explore default probabilities, calibration, model drift and feature explanations.",
+  },
+  {
     name: "Market Risk Analytics Lab",
     url: "/market-risk-lab/",
     displayUrl: "otsima.dev/market-risk-lab",

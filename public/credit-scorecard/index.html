@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Credit Scorecard &amp; Model Validation Lab · Otsima Research</title>
+    <link rel="icon" href="mark.svg" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="lab.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap top">
+        <a class="brand" href="#overview"
+          ><img width="38" height="38" alt="" src="mark.svg" />Credit
+          <b>Scorecard</b></a
+        >
+        <nav aria-label="Research views"></nav>
+        <a class="back" href="/projects">Portfolio ↗</a>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="intro">
+        <div>
+          <small>OTSIMA FINANCIAL RESEARCH &nbsp; / &nbsp; 02</small>
+          <h1>Credit Scorecard &amp; Model Validation Lab</h1>
+          <p>
+            How does a transparent scorecard compare with boosted trees on
+            unseen credit histories?
+          </p>
+        </div>
+        <span class="badge">Synthetic · 365 days</span>
+      </div>
+      <form>
+        <label
+          >Research dataset<select id="dataset">
+            <option>Baseline histories</option>
+            <option>Shifted population</option>
+          </select></label
+        >
+        <label
+          >Model version<select id="version">
+            <option>v1 · Standard</option>
+            <option>v2 · Constrained</option>
+          </select></label
+        >
+        <label
+          >Evaluation cohort<select id="cohort">
+            <option>2020 · Training</option>
+            <option>2022 · Validation</option>
+            <option selected>2024 · Holdout</option>
+          </select></label
+        >
+        <button>Load experiment →</button>
+      </form>
+      <div id="status" role="status">Loading research snapshot…</div>
+      <article></article>
+      <footer>
+        Educational use only · No real applicants, lending decisions or IFRS 9
+        provisions.
+        <a href="https://github.com/otsimaofficial/credit-scorecard"
+          >Source &amp; methodology ↗</a
+        >
+      </footer>
+    </main>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
