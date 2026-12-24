@@ -34,7 +34,7 @@ const Projects = () => {
           My work in financial research and biomedical engineering.
         </p>
       </div>
-      <div className="project-item mt-10">
+      <div className="project-item mt-10 space-y-8">
         {softwareProjects.map((a) => (
           <a
             key={a.name}

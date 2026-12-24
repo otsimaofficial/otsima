@@ -162,6 +162,14 @@ export const eventPics = [
 
 export const softwareProjects = [
   {
+    name: "Market Risk Analytics Lab",
+    url: "/market-risk-lab/",
+    displayUrl: "otsima.dev/market-risk-lab",
+    image: "/websites/market-risk-lab.svg",
+    description:
+      "Explore Value at Risk, Expected Shortfall and GARCH volatility models with reproducible synthetic data and historical holdout tests.",
+  },
+  {
     name: "Naira Lens",
     // Served from this domain (proxied to Vercel) via rewrites in vercel.json
     url: "/naira-lens/",

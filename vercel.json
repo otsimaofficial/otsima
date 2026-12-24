@@ -1,8 +1,10 @@
 {
   "redirects": [
+    { "source": "/market-risk-lab", "destination": "/market-risk-lab/", "permanent": false },
     { "source": "/naira-lens", "destination": "/naira-lens/", "permanent": false }
   ],
   "rewrites": [
+    { "source": "/market-risk-lab/", "destination": "/market-risk-lab/index.html" },
     { "source": "/naira-lens/", "destination": "https://naira-lens-flax.vercel.app/" },
     { "source": "/naira-lens/:path+", "destination": "https://naira-lens-flax.vercel.app/:path+" },
     { "source": "/api/subscribe", "destination": "https://naira-lens-flax.vercel.app/api/subscribe" },

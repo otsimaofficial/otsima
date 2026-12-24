@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Market Risk Analytics Lab · Otsima Research</title>
+    <link rel="icon" href="mark.svg" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap top">
+        <a class="brand" href="#overview"
+          ><img width="38" height="38" alt="" src="mark.svg" />Market Risk
+          <b>Lab</b></a
+        >
+        <nav aria-label="Research views"></nav>
+        <a class="back" href="https://www.otsima.dev/projects">Portfolio ↗</a>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="intro">
+        <div>
+          <small>OTSIMA FINANCIAL RESEARCH &nbsp; / &nbsp; 01</small>
+          <h1>Market Risk Analytics Lab</h1>
+          <p>
+            Compare tail losses and volatility models against a historical
+            holdout.
+          </p>
+        </div>
+        <span class="badge">Synthetic data · 1 day</span>
+      </div>
+      <form>
+        <label
+          >Dataset<select id="dataset">
+            <option value="single">Synthetic index</option>
+            <option value="basket">60/40 synthetic basket</option>
+          </select></label
+        >
+        <label
+          >Holdout year<select id="year">
+            <option>2025</option>
+            <option>2024</option>
+            <option>2023</option>
+            <option>2022</option>
+          </select></label
+        >
+        <label
+          >Confidence<select id="confidence">
+            <option value=".95">95%</option>
+            <option value=".975">97.5%</option>
+            <option value=".99">99%</option>
+          </select></label
+        >
+        <label
+          >VaR model<select id="method">
+            <option>Historical</option>
+            <option>Gaussian</option>
+            <option>Monte Carlo</option>
+          </select></label
+        >
+        <button id="run">Run experiment →</button>
+      </form>
+      <div id="status" role="status">Loading experiment…</div>
+      <article></article>
+      <footer>
+        Educational research only · Synthetic observations, not investment
+        advice or regulatory estimates.
+        <a href="https://github.com/otsimaofficial/market-risk-lab"
+          >Source & methodology ↗</a
+        >
+      </footer>
+    </main>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

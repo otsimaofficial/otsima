@@ -159,7 +159,7 @@ const Highlights = () => {
         blurb="Financial research tools and biomedical engineering projects."
         to="/projects"
       >
-        <div className="max-w-lg">
+        <div className="grid gap-6 md:grid-cols-2">
           {softwareProjects.map((a) => (
             <SiteCard
               key={a.name}
