@@ -1,0 +1,114 @@
+.intro h1 {
+  font-size: clamp(30px, 3.4vw, 45px);
+}
+.intro p {
+  max-width: 62ch;
+}
+form label:first-child {
+  flex: 1;
+}
+form label:nth-child(2),
+form label:nth-child(4) {
+  flex: 1.25;
+}
+.meta {
+  font-size: 14px;
+  margin: 16px 0;
+}
+.stat strong {
+  font-size: clamp(23px, 2.3vw, 33px);
+}
+.key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 12px 0;
+  font-size: 14px;
+}
+td {
+  white-space: nowrap;
+}
+td.cell {
+  text-align: center;
+  padding: 8px;
+  border: 2px solid white;
+}
+h2 {
+  font-size: 23px;
+}
+.scroll:focus-visible {
+  outline-offset: -3px;
+}
+section a {
+  display: inline-block;
+  margin-top: 8px;
+}
+.notice {
+  background: #f5faf7;
+  padding: 15px;
+  border-radius: 12px;
+  margin: 14px 0;
+}
+.inline {
+  display: inline-block;
+  margin: 12px 0;
+  min-width: 170px;
+}
+svg text {
+  font-family: Outfit, Arial, sans-serif;
+}
+@media (max-width: 700px) {
+  .brand {
+    font-size: 20px;
+  }
+  select {
+    font-size: 13px;
+  }
+  .tip:focus:after,
+  .tip:hover:after {
+    position: fixed;
+    bottom: 8px;
+    left: 5%;
+    width: 80%;
+  }
+  .stat p {
+    font-size: 13px;
+  }
+  .scroll td {
+    font-size: 14px;
+  }
+  .key {
+    gap: 10px;
+  }
+}
+@media print {
+  section,
+  figure {
+    padding: 8px;
+  }
+  td,
+  th,
+  td.cell {
+    font-size: 8pt;
+    padding: 4px;
+  }
+  section {
+    break-inside: auto;
+  }
+  tr {
+    break-inside: avoid;
+  }
+  .scroll {
+    overflow: visible;
+  }
+  .key {
+    font-size: 11px;
+  }
+  .inline {
+    display: none;
+  }
+  td.cell {
+    color: black !important;
+    background: white !important;
+  }
+}

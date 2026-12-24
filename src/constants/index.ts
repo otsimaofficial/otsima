@@ -162,6 +162,14 @@ export const eventPics = [
 
 export const softwareProjects = [
   {
+    name: "FGN Sovereign Yield Curve Explorer",
+    url: "/yield-curve-explorer/",
+    displayUrl: "otsima.dev/yield-curve-explorer",
+    image: "/websites/yield-curve-explorer.svg",
+    description:
+      "Compare Nelson-Siegel and Svensson curves across synthetic NGN archives. Inspect spot-rate calibration, maturity gaps and historical yield factors.",
+  },
+  {
     name: "Bond Pricing & Risk Toolkit",
     url: "/bond-risk-toolkit/",
     displayUrl: "otsima.dev/bond-risk-toolkit",

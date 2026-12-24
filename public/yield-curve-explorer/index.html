@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>FGN Sovereign Yield Curve Explorer · Otsima Research</title>
+    <link rel="icon" href="mark.svg" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="curve.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap top">
+        <a class="brand" href="#overview"
+          ><img width="38" height="38" alt="" src="mark.svg" />Yield
+          <b>Explorer</b></a
+        >
+        <nav aria-label="Research views"></nav>
+        <a class="back" href="https://www.otsima.dev/projects">Portfolio ↗</a>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="intro">
+        <div>
+          <small>OTSIMA FINANCIAL RESEARCH &nbsp; / &nbsp; 04</small>
+          <h1>FGN Sovereign Yield Curve Explorer</h1>
+          <p>
+            How does the shape of a yield curve change when observations are
+            sparse?
+          </p>
+        </div>
+        <span class="badge">Synthetic · NGN</span>
+      </div>
+      <form>
+        <label
+          >Archive<select id="archive">
+            <option>Complete</option>
+            <option>With gaps</option>
+          </select></label
+        >
+        <label
+          >Curve type<select id="kind">
+            <option>Coupon YTM</option>
+            <option>Auction rate</option>
+            <option>Spot from prices</option>
+          </select></label
+        >
+        <label>As of<select id="date"></select></label>
+        <label
+          >Model<select id="model">
+            <option>Linear</option>
+            <option selected>Nelson–Siegel</option>
+            <option>NSS</option>
+          </select></label
+        >
+        <button>Explore →</button>
+      </form>
+      <div id="status" role="status">Loading archive…</div>
+      <article></article>
+      <footer>
+        Educational research · Fictional rates, not Nigerian market observations
+        or forecasts.
+        <a href="https://github.com/otsimaofficial/yield-curve-explorer"
+          >Source &amp; methods ↗</a
+        >
+      </footer>
+    </main>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

@@ -1,11 +1,13 @@
 {
   "redirects": [
+    { "source": "/yield-curve-explorer", "destination": "/yield-curve-explorer/", "permanent": false },
     { "source": "/bond-risk-toolkit", "destination": "/bond-risk-toolkit/", "permanent": false },
     { "source": "/credit-scorecard", "destination": "/credit-scorecard/", "permanent": false },
     { "source": "/market-risk-lab", "destination": "/market-risk-lab/", "permanent": false },
     { "source": "/naira-lens", "destination": "/naira-lens/", "permanent": false }
   ],
   "rewrites": [
+    { "source": "/yield-curve-explorer/", "destination": "/yield-curve-explorer/index.html" },
     { "source": "/bond-risk-toolkit/", "destination": "/bond-risk-toolkit/index.html" },
     { "source": "/credit-scorecard/", "destination": "/credit-scorecard/index.html" },
     { "source": "/market-risk-lab/", "destination": "/market-risk-lab/index.html" },
