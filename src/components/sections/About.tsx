@@ -40,32 +40,32 @@ const About = () => {
   }, []);
 
   return (
-    <section className="about-section bg-tetiary md:gap-50 my-5 md:my-10 md:mx-30 p-4 md:p-14">
-      <div className="flex  justify-left gap-5 md:gap-40">
+    <section className="about-section bg-tetiary my-5 md:my-10 md:mx-[5vw] xl:mx-30 p-4 md:p-8 xl:p-14">
+      <div className="md:grid md:grid-cols-[minmax(0,32%)_1fr] md:gap-[5vw] 2xl:gap-40">
         <img
           src="/home/about.png"
-          alt="AboutImg"
-          className="about-img w-45 h-80 md:w-85 md:h-150 hidden md:block"
+          alt="Emmanuel Otsima Ogbu"
+          className="about-img hidden md:block w-full max-w-85 h-auto self-end"
         />
-        <div className="about-text">
+        <div className="about-text flex flex-col justify-between gap-3 md:gap-4 text-sm leading-relaxed md:text-[19px] md:leading-7 xl:text-xl">
           <h2 className="text-primary text-3xl font-bold ">About Me</h2>
-          <p className="text-secondary pt-2 text-xs md:text-lg">
+          <p className="text-secondary">
             Hello, I’m <strong>Emmanuel Otsima Ogbu</strong>, a multidisciplinary
             engineer building at the intersection of{" "}
             <strong>Health, Finance, and Technology.</strong>
           </p>
-          <div id="about-details" className={isExpanded ? "block" : "hidden md:block"}>
-            <p className="text-secondary pt-2 text-xs md:text-lg">
+          <div id="about-details" className={isExpanded ? "contents" : "hidden md:contents"}>
+            <p className="text-secondary">
               I hold a B.Eng. in Biomedical Engineering from the University of
               Ilorin and am currently pursuing an MSc in Financial Engineering
               at WorldQuant University.
             </p>
-            <p className="text-secondary pt-2 text-xs md:text-lg">
+            <p className="text-secondary">
               My work philosophy is rooted in the belief that human potential
               is limitless and that our greatest limitation is often the
               boundary of our own imagination.
             </p>
-            <p className="text-secondary pt-2 text-xs md:text-lg">
+            <p className="text-secondary">
               Driven by curiosity and a commitment to growth, I seek
               opportunities to learn, collaborate, and contribute to meaningful
               projects that solve real-world problems and advance humanity.
@@ -81,7 +81,7 @@ const About = () => {
             {isExpanded ? "See Less" : "See More"}
             {isExpanded ? <FaChevronUp /> : <FaChevronDown />}
           </button>
-          <div className="about-social md:flex justify-left gap-8 mt-8 hidden">
+          <div className="about-social hidden md:flex gap-8">
             <Link
               to="https://www.linkedin.com/in/otsimaofficial/"
               target="_blank"
