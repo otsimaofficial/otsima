@@ -50,70 +50,37 @@ const About = () => {
         <div className="about-text">
           <h2 className="text-primary text-3xl font-bold ">About Me</h2>
           <p className="text-secondary pt-2 text-xs md:text-lg">
-            Hello, I’m Emmanuel Otsima Ogbu, a proudly Nigerian Christian and
-            multidisciplinary engineer building at the intersection of
-            Health, Finance, Technology & Media.
+            Hello, I’m <strong>Emmanuel Otsima Ogbu</strong>, a multidisciplinary
+            engineer building at the intersection of{" "}
+            <strong>Health, Finance, and Technology.</strong>
           </p>
-          {!isExpanded && (
-            <button
-              onClick={() => setIsExpanded(true)}
-              className="flex gap-3 items-center text-primary md:hidden"
-            >
-              <p> See More</p> <FaChevronDown />
-            </button>
-          )}
-          <div className="hidden md:block">
+          <div id="about-details" className={isExpanded ? "block" : "hidden md:block"}>
             <p className="text-secondary pt-2 text-xs md:text-lg">
-              I hold a B.Eng in Biomedical Engineering from the University of
-              Ilorin and I’m currently pursuing an MSc in Financial
-              Engineering at WorldQuant University. I believe that humans
-              have unlimited capacity to become whatever they set their
-              minds to and the greatest minds of them is yet to maximise
-              he/her capacity.
+              I hold a B.Eng. in Biomedical Engineering from the University of
+              Ilorin and am currently pursuing an MSc in Financial Engineering
+              at WorldQuant University.
             </p>
             <p className="text-secondary pt-2 text-xs md:text-lg">
-              My work spans four domains: Healthcare (clinical informatics,
-              EHR, medical devices), Finance (financial engineering,
-              algorithmic trading), Technology (blockchain, smart contracts,
-              AI & data science), and Media (cinematography, content
-              production, digital marketing).
+              My work philosophy is rooted in the belief that human potential
+              is limitless and that our greatest limitation is often the
+              boundary of our own imagination.
             </p>
             <p className="text-secondary pt-2 text-xs md:text-lg">
-              Let’s connect if you’re building something bold; I’m a
-              strategic partner who can engineer ideas into reality across any
-              of these worlds.
+              Driven by curiosity and a commitment to growth, I seek
+              opportunities to learn, collaborate, and contribute to meaningful
+              projects that solve real-world problems and advance humanity.
             </p>
           </div>
-          {isExpanded && (
-            <div className="md:hidden">
-              <p className="text-secondary pt-2 text-xs md:text-lg">
-                I hold a B.Eng in Biomedical Engineering from the University of
-                Ilorin and I’m currently pursuing an MSc in Financial
-                Engineering at WorldQuant University. I believe that humans
-                have unlimited capacity to become whatever they set their
-                minds to and the greatest minds of them is yet to maximise
-                he/her capacity.
-              </p>
-              <p className="text-secondary pt-2 text-xs md:text-lg">
-                My work spans four domains: Healthcare (clinical informatics,
-                EHR, medical devices), Finance (financial engineering,
-                algorithmic trading), Technology (blockchain, smart contracts,
-                AI & data science), and Media (cinematography, content
-                production, digital marketing).
-              </p>
-              <p className="text-secondary pt-2 text-xs md:text-lg">
-                Let’s connect if you’re building something bold; I’m a
-                strategic partner who can engineer ideas into reality across any
-                of these worlds.
-              </p>
-              <button
-                onClick={() => setIsExpanded(false)}
-                className="flex gap-3 items-center text-primary"
-              >
-                <p> See Less</p> <FaChevronUp />
-              </button>
-            </div>
-          )}
+          <button
+            type="button"
+            aria-expanded={isExpanded}
+            aria-controls="about-details"
+            onClick={() => setIsExpanded(!isExpanded)}
+            className="flex gap-3 items-center text-primary md:hidden"
+          >
+            {isExpanded ? "See Less" : "See More"}
+            {isExpanded ? <FaChevronUp /> : <FaChevronDown />}
+          </button>
           <div className="about-social md:flex justify-left gap-8 mt-8 hidden">
             <Link
               to="https://www.linkedin.com/in/otsimaofficial/"
