@@ -36,7 +36,7 @@ const Hero = () => {
           <span className="uppercase font-extrabold">mmanuel Otsima Ogbu</span>
         </h1>
         <div className="hero-pills flex flex-wrap gap-2 justify-center md:justify-start">
-          {["Healthcare", "Finance", "Technology", "Media"].map((domain) => (
+          {["Healthcare", "Finance", "Technology"].map((domain) => (
             <span
               key={domain}
               className="text-xs font-medium text-white border border-white/70 px-3 py-1 rounded-full backdrop-blur-sm"
